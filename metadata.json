@@ -1,0 +1,6 @@
+{
+  "name": "워드레인",
+  "description": "엑셀 파일로 나만의 영단어장을 불러와 즐기는 영어단어 산성비 타자 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
