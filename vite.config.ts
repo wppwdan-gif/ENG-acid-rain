@@ -4,7 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig((base: '/wppwdan-gif.github.io/') => {
   return {
     plugins: [
       react(),
